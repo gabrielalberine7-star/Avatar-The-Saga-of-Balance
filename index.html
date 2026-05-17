@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A cinematic fan-made website celebrating Avatar: The Last Airbender and The Legend of Korra.">
+  <title>Avatar: The Saga of Balance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-noise" aria-hidden="true"></div>
+  <div class="cursor-light" aria-hidden="true"></div>
+
+  <header class="site-header" aria-label="Primary navigation">
+    <a class="brand-mark" href="#hero" aria-label="Avatar saga home">
+      <span class="brand-symbol" aria-hidden="true"></span>
+      <span>Avatar Saga</span>
+    </a>
+    <nav class="nav-links" aria-label="Page sections">
+      <a href="#cycle">Cycle</a>
+      <a href="#aang">Aang</a>
+      <a href="#korra">Korra</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#nations">Nations</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Main cinematic transformation hero. Replace the two image placeholder blocks inside this section when you add final artwork. -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero-sky" aria-hidden="true"></div>
+      <div class="hero-water" aria-hidden="true"></div>
+      <div class="hero-fireline" aria-hidden="true"></div>
+      <div class="hero-parallax layer-mountains" data-depth="0.08" aria-hidden="true"></div>
+      <div class="hero-parallax layer-temple" data-depth="0.16" aria-hidden="true"></div>
+      <div class="hero-parallax layer-mist" data-depth="0.24" aria-hidden="true"></div>
+
+      <div class="particle-field" data-particles="hero" aria-hidden="true"></div>
+      <div class="energy-web" aria-hidden="true"></div>
+      <div class="wind-ribbons" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div class="avatar-rings" aria-hidden="true">
+        <span class="ring ring-water"></span>
+        <span class="ring ring-earth"></span>
+        <span class="ring ring-fire"></span>
+        <span class="ring ring-air"></span>
+      </div>
+      <div class="elemental-glyphs" aria-hidden="true">
+        <span class="glyph water">Water</span>
+        <span class="glyph earth">Earth</span>
+        <span class="glyph fire">Fire</span>
+        <span class="glyph air">Air</span>
+      </div>
+      <div class="screen-flash" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <p class="eyebrow reveal">The cycle remembers every life</p>
+        <h1 id="hero-title" class="hero-title reveal">Avatar: The Saga of Balance</h1>
+        <p class="hero-subtitle reveal">From Aang to Korra, the Avatar rises to restore harmony between worlds.</p>
+        <div class="hero-actions reveal">
+          <button class="avatar-button" id="avatarButton" type="button" aria-pressed="false">
+            <span class="button-aura" aria-hidden="true"></span>
+            <span>Enter the Avatar State</span>
+          </button>
+          <a class="ghost-link" href="#cycle">Explore the Cycle</a>
+        </div>
+      </div>
+
+      <div class="character-stage hero-parallax" data-depth="-0.1" aria-label="Aang and Korra Avatar State transition animation">
+        <div class="spirit-halo" aria-hidden="true"></div>
+        <figure class="avatar-visual">
+          <!-- Base-form image placeholder: this poster was extracted from your sent GIF. Replace src with your normal base-form image later if desired. -->
+          <img class="avatar-art avatar-poster" src="assets/avatar-transition-poster.png" alt="Aang and Korra before entering the Avatar State">
+
+          <!-- Avatar State transition GIF from the file you sent. Replace data-src with your final transition animation later if desired. -->
+          <img class="avatar-art avatar-gif" id="avatarTransitionGif" data-src="assets/aang_korra_avatar_state_transition.gif" alt="Animated transition of Aang and Korra entering the Avatar State">
+
+          <!-- Avatar-state image placeholder: this final frame was extracted from your sent GIF. Replace src with your final glowing Avatar State image later if desired. -->
+          <img class="avatar-art avatar-final" src="assets/avatar-transition-final.png" alt="">
+
+          <span class="avatar-vignette" aria-hidden="true"></span>
+          <span class="avatar-scanlight" aria-hidden="true"></span>
+          <span class="eye-glow eye-aang" aria-hidden="true"></span>
+          <span class="eye-glow eye-korra" aria-hidden="true"></span>
+          <span class="avatar-energy-line line-one" aria-hidden="true"></span>
+          <span class="avatar-energy-line line-two" aria-hidden="true"></span>
+          <span class="avatar-energy-line line-three" aria-hidden="true"></span>
+        </figure>
+        <div class="energy-burst" aria-hidden="true"></div>
+      </div>
+
+      <a class="scroll-sigil" href="#cycle" aria-label="Scroll to The Avatar Cycle">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- Avatar cycle overview with four elemental cards and animated symbol placeholders. -->
+    <section class="section cycle-section" id="cycle" aria-labelledby="cycle-title">
+      <div class="section-inner">
+        <div class="section-heading reveal">
+          <p class="eyebrow">The Avatar Cycle</p>
+          <h2 id="cycle-title">Water. Earth. Fire. Air.</h2>
+          <p>The Avatar is reborn through the four nations, carrying every past life into a new age of conflict, wisdom, and choice.</p>
+        </div>
+        <div class="cycle-orbit reveal" aria-hidden="true">
+          <span class="orbit-core"></span>
+          <span class="orbit-line"></span>
+          <span class="orbit-dot water"></span>
+          <span class="orbit-dot earth"></span>
+          <span class="orbit-dot fire"></span>
+          <span class="orbit-dot air"></span>
+        </div>
+        <div class="element-grid">
+          <article class="element-card reveal water-card">
+            <div class="element-symbol" aria-hidden="true"><span></span></div>
+            <h3>Water</h3>
+            <p>Adaptable, healing, and relentless, water teaches the Avatar to move with the world without surrendering purpose.</p>
+          </article>
+          <article class="element-card reveal earth-card">
+            <div class="element-symbol" aria-hidden="true"><span></span></div>
+            <h3>Earth</h3>
+            <p>Patient and unbreakable, earth demands presence, courage, and the will to stand when destiny becomes heavy.</p>
+          </article>
+          <article class="element-card reveal fire-card">
+            <div class="element-symbol" aria-hidden="true"><span></span></div>
+            <h3>Fire</h3>
+            <p>Power, life, and transformation burn at the heart of fire, reminding the Avatar that energy must be guided.</p>
+          </article>
+          <article class="element-card reveal air-card">
+            <div class="element-symbol" aria-hidden="true"><span></span></div>
+            <h3>Air</h3>
+            <p>Freedom and compassion shape air, lifting the Avatar beyond violence toward imagination, mercy, and spirit.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="era-section aang-era" id="aang" aria-labelledby="aang-title">
+      <div class="era-bg era-bg-aang" aria-hidden="true"></div>
+      <div class="era-parallax cloud-one" data-speed="0.18" aria-hidden="true"></div>
+      <div class="era-parallax cloud-two" data-speed="0.26" aria-hidden="true"></div>
+      <div class="era-content">
+        <div class="era-copy reveal">
+          <p class="eyebrow">Aang's Era</p>
+          <h2 id="aang-title">The last airbender carried the weight of a broken world.</h2>
+          <p>Aang awakens into a century of war, grief, and impossible expectation. His journey is not only about mastering the elements, but about protecting the gentleness that makes him worthy of power.</p>
+        </div>
+        <div class="story-panels">
+          <article class="story-panel reveal">
+            <span>01</span>
+            <h3>The Last Airbender</h3>
+            <p>A vanished nation survives through one child, one sky bison, and a promise to keep moving.</p>
+          </article>
+          <article class="story-panel reveal">
+            <span>02</span>
+            <h3>The War</h3>
+            <p>The Fire Nation's conquest forces the Avatar to become hope before he feels ready.</p>
+          </article>
+          <article class="story-panel reveal">
+            <span>03</span>
+            <h3>Friendship</h3>
+            <p>Katara, Sokka, Toph, Zuko, and Aang prove that found family can bend history.</p>
+          </article>
+          <article class="story-panel reveal">
+            <span>04</span>
+            <h3>Destiny</h3>
+            <p>Mercy becomes Aang's rebellion, and balance is restored without abandoning who he is.</p>
+          </article>
+          <article class="story-panel reveal">
+            <span>05</span>
+            <h3>Balance Restored</h3>
+            <p>The war ends, but Aang's legacy begins in the patient work of rebuilding trust.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="era-section korra-era" id="korra" aria-labelledby="korra-title">
+      <div class="era-bg era-bg-korra" aria-hidden="true"></div>
+      <div class="tech-grid" aria-hidden="true"></div>
+      <div class="spirit-current" aria-hidden="true"></div>
+      <div class="era-content reverse">
+        <div class="era-copy reveal">
+          <p class="eyebrow">Korra's Era</p>
+          <h2 id="korra-title">A modern Avatar faces a world that refuses to stay still.</h2>
+          <p>Korra inherits a world of radios, cities, revolutions, and spiritual fractures. Her strength is tested by change itself, until identity becomes the battlefield and healing becomes the victory.</p>
+        </div>
+        <div class="korra-mosaic reveal">
+          <span class="mosaic-tile">New World</span>
+          <span class="mosaic-tile tile-large">Technology</span>
+          <span class="mosaic-tile">Change</span>
+          <span class="mosaic-tile">Spiritual Conflict</span>
+          <span class="mosaic-tile">Identity</span>
+          <span class="mosaic-tile tile-wide">Balance in a modern age</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section timeline-section" id="timeline" aria-labelledby="timeline-title">
+      <div class="section-inner">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Timeline of the Saga</p>
+          <h2 id="timeline-title">Moments that reshaped the world.</h2>
+          <p>Hover or focus each chapter to feel the cycle flare brighter.</p>
+        </div>
+        <ol class="timeline" aria-label="Avatar saga timeline">
+          <li class="timeline-item reveal" tabindex="0">
+            <span class="timeline-year">100 AG</span>
+            <div>
+              <h3>Aang Awakens</h3>
+              <p>The Avatar returns from the ice and discovers the cost of absence.</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal" tabindex="0">
+            <span class="timeline-year">War's End</span>
+            <div>
+              <h3>Balance Without Bloodshed</h3>
+              <p>Aang defeats Ozai and chooses a future beyond revenge.</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal" tabindex="0">
+            <span class="timeline-year">Republic City</span>
+            <div>
+              <h3>A New World Rises</h3>
+              <p>Nations collide, innovate, and struggle to share one skyline.</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal" tabindex="0">
+            <span class="timeline-year">Harmonic Convergence</span>
+            <div>
+              <h3>Spirits Return</h3>
+              <p>Korra opens a door that changes the relationship between worlds forever.</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal" tabindex="0">
+            <span class="timeline-year">After Kuvira</span>
+            <div>
+              <h3>Healing as Strength</h3>
+              <p>The Avatar learns that recovery, vulnerability, and choice are forms of power.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section nations-section" id="nations" aria-labelledby="nations-title">
+      <div class="section-inner">
+        <div class="section-heading reveal">
+          <p class="eyebrow">The Four Nations</p>
+          <h2 id="nations-title">Four cultures, one fragile harmony.</h2>
+        </div>
+        <div class="nation-grid">
+          <article class="nation-card water reveal">
+            <span class="nation-mark" aria-hidden="true"></span>
+            <h3>Water Tribe</h3>
+            <p>Moonlit resilience, healing traditions, and communities shaped by tide, ice, and kinship.</p>
+          </article>
+          <article class="nation-card earth reveal">
+            <span class="nation-mark" aria-hidden="true"></span>
+            <h3>Earth Kingdom</h3>
+            <p>Ancient cities, enduring walls, and a people whose strength is rooted in place.</p>
+          </article>
+          <article class="nation-card fire reveal">
+            <span class="nation-mark" aria-hidden="true"></span>
+            <h3>Fire Nation</h3>
+            <p>Sun-born intensity, ambition, artistry, and the long work of transforming power into peace.</p>
+          </article>
+          <article class="nation-card air reveal">
+            <span class="nation-mark" aria-hidden="true"></span>
+            <h3>Air Nomads</h3>
+            <p>Spiritual freedom, playful wisdom, and the belief that detachment can deepen compassion.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="legacy-section" id="legacy" aria-labelledby="legacy-title">
+      <div class="legacy-glow" aria-hidden="true"></div>
+      <div class="legacy-content reveal">
+        <p class="eyebrow">Legacy of Balance</p>
+        <h2 id="legacy-title">Every Avatar inherits a world unfinished.</h2>
+        <blockquote>
+          <p>Balance is not a final victory. It is the courage to listen, change, and rise again when the world asks for more than power.</p>
+        </blockquote>
+        <p>The saga endures because Aang and Korra do not save the world by becoming untouchable legends. They save it by growing, failing, choosing mercy, choosing truth, and accepting that responsibility is carried one breath at a time.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Fan-made project inspired by the Avatar saga. Built for learning and creative purposes.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
